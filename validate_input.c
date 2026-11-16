@@ -1,18 +1,16 @@
-************************************************************************* */
+/* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
 /*   validate_input.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/13 18:37:52 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/13 20:13:33 by martcard         ###   ########.fr       */
+/*   Created: 2026/11/16 17:29:49 by martcard          #+#    #+#             */
+/*   Updated: 2026/11/16 20:30:33 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 
-#comprueba si una cadena representa un int válido
-#admite + o - seguido solo de numeros
 int	check_digit(char *array)
 {
 	int	i;
@@ -24,15 +22,13 @@ int	check_digit(char *array)
 		return (0);
 	while (array[i] != '\0')
 	{
-		if (ft_isdigit(str[i]) == 0)
+		if (ft_isdigit(array[i]) == 0)
 			return (0);
 		i++;
 	}
 	return (1);
 }
 
-#libera toda la memoria de split
-#incluyendo cada subcadena y el array principal
 void	free_split(char **split)
 {
 	int	i;
@@ -48,9 +44,6 @@ void	free_split(char **split)
 	free(split);
 }
 
-#separa los argumentos de entrada por espacios, q no estén vacíos
-# y que sean el formarto correcto
-#
 int	validate_args(int argc, char **argv)
 {
 	char	**split;
@@ -76,4 +69,39 @@ int	validate_args(int argc, char **argv)
 	return (1);
 }
 
+long	ft_atol(const char *str)
+{
+	long	res;
+	int		sign;
+	int		i;
 
+	res = 0;
+	sign = 1;
+	i = 0;
+	while (str[i] == ' ' || (str[i] >= 9 && str[i] <= 13))
+		i++;
+	if (str[i] == '-' || str[i] == '+')
+	{
+		if (str[i] == '-')
+			sign = -1;
+		i++;
+	}
+	while (str[i] >= '0' && str[i] <= '9')
+	{
+		res = (res * 10) + (str[i] - '0');
+		i++;
+	}
+	return (res * sign);
+}
+
+//suponiendo que la lista es doblemente enlazada
+int	check_duplicate(t_stack *stack, int num)
+{
+	while (stack)
+	{
+		if (stack->nbr == num)
+			return (1);
+		stack = stack->next;
+	}
+	return (0);
+}
