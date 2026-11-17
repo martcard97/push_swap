@@ -1,74 +1,18 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   validate_input.c                                   :+:      :+:    :+:   */
+/*   parse_utils.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/16 17:29:49 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/16 20:30:33 by martcard         ###   ########.fr       */
+/*   Created: 2026/11/17 18:51:25 by martcard          #+#    #+#             */
+/*   Updated: 2026/11/17 19:04:44 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "push_swap.h"
 
-int	check_digit(char *array)
-{
-	int	i;
-
-	i = 0;
-	if (array[i] == '+' || array[i] == '-')
-		i++;
-	if (array[i] == '\0')
-		return (0);
-	while (array[i] != '\0')
-	{
-		if (ft_isdigit(array[i]) == 0)
-			return (0);
-		i++;
-	}
-	return (1);
-}
-
-void	free_split(char **split)
-{
-	int	i;
-
-	if (!split)
-		return ;
-	i = 0;
-	while (split[i])
-	{
-		free(split[i]);
-		i++;
-	}
-	free(split);
-}
-
-int	validate_args(int argc, char **argv)
-{
-	char	**split;
-	int		i;
-	int		j;
-
-	i = 1;
-	while (i < argc)
-	{
-		split = ft_split(argv[i], ' ');
-		if (!split || !split[0])
-			return (free_split(split), 0);
-		j = 0;
-		while (split[j])
-		{
-			if (!check_digit(split[j]))
-				return (free_split(split), 0);
-			j++;
-		}
-		free_split(split);
-		i++;
-	}
-	return (1);
-}
-
+//convierte cadena a num para ver si esta dentro de INT
 long	ft_atol(const char *str)
 {
 	long	res;
