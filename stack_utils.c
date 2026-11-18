@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:46:33 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/18 19:04:22 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/18 20:16:59 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,7 @@ t_stack	*create_node(int nbr)
 //add_back(t_node **stack, t_node *new_node)
 //engancha el nodo final de la lista y actualiza los punteros next del nodo 
 // anterior y prev del nuevo nodo
-t_stack	*add_back(t_stack **stack, t_stack *new_node)
+void	add_back(t_stack **stack, t_stack *new_node)
 {
 	t_stack	*last;
 
@@ -47,6 +47,7 @@ t_stack	*add_back(t_stack **stack, t_stack *new_node)
 		last = last->next;
 	last->next = new_node;
 	new_node->prev = last;
+	return ;
 }
 //is_sorted para ver si la lista esta ordenada de menor a mayor
 int	is_sorted(t_stack	*stack)
