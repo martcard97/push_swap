@@ -1,16 +1,17 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   parse.c                                            :+:      :+:    :+:   */
+/*   parseo.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 17:29:49 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/17 19:03:32 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/18 18:07:55 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <limits.h>
+#include "push_swap.h"
 
 //sintaxis correcta
 int	check_digit(char *array)
@@ -85,4 +86,34 @@ int	validate_args(int argc, char **argv)
 		i++;
 	}
 	return (1);
+}
+
+t_stack *parse_args(int argc, char **argv)
+{
+	t_stack	*stack_a;
+	char	**split;
+	int	i;
+	int	j;
+
+	stack_a = NULL;
+	i = 1;
+	while (i < argc)
+	{
+		split = ft_split(argv[i], ' ');
+		if (!split || !split[0])
+			error_exit(&stack_a, split);
+		j = 0;
+		while (split[j])
+		{
+			if (!is_valid_num(split[j]))
+				error_exit(&stack_a, split);
+			if (check_duplicate(stack_a, (int)ft_atol(split[j])))
+				error_exit(&stack_a, split);
+			add_back(&stack_a, create_node((int)ft_atol(split[j])));
+			j++;
+		}
+		free_split(split);
+		i++;
+	}
+	return (stack_a);
 }

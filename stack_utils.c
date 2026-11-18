@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:46:33 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/17 21:59:37 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/18 19:04:22 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,9 +48,16 @@ t_stack	*add_back(t_stack **stack, t_stack *new_node)
 	last->next = new_node;
 	new_node->prev = last;
 }
-//check_duplicate(t_node *stack, int value)
-//recorre la lista creada hasta el momento comparando value con cada nodo
-// para evitar recorridos
-
-//free_stack(t_node **stack)
-//recorre la lista liberando nodo a nodo la memoria reservada
+//is_sorted para ver si la lista esta ordenada de menor a mayor
+int	is_sorted(t_stack	*stack)
+{
+	if (!stack)
+		return (1);
+	while (stack->next)
+	{
+		if (stack->nbr > stack->next->nbr)
+			return (0);
+		stack = stack->next;
+	}
+	return (1);
+}
