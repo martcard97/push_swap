@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 17:29:49 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/19 19:04:00 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/19 19:19:59 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,6 @@ static	int	check_digit(char *array)
 	return (1);
 }
 
-//int dentro de los limites
 static int	is_valid_num(char *str)
 {
 	long	num;
