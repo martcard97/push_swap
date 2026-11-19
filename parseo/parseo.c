@@ -6,15 +6,14 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 17:29:49 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/19 17:09:24 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/19 19:04:00 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <limits.h>
 #include "push_swap.h"
 
 //sintaxis correcta
-int	check_digit(char *array)
+static	int	check_digit(char *array)
 {
 	int	i;
 
@@ -48,9 +47,9 @@ static int	is_valid_num(char *str)
 static void	process_split(t_stack **stack_a, char **split)
 {
 	t_stack	*node;
-	int	num;
-	int	j;
-
+	int		num;
+	int		j;
+	
 	if (!split || !split[0])
 		error_exit(stack_a, split);
 	j = 0;
@@ -70,7 +69,7 @@ static void	process_split(t_stack **stack_a, char **split)
 	free_split(split);
 }
 
-t_stack *parse_args(int argc, char **argv)
+t_stack	*parse_args(int argc, char **argv)
 {
 	t_stack	*stack_a;
 	char	**split;

@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/17 18:51:25 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/18 20:15:04 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/19 19:04:26 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,12 +33,13 @@ long	ft_atol(const char *str)
 	while (str[i] >= '0' && str[i] <= '9')
 	{
 		res = (res * 10) + (str[i] - '0');
+		if (res * sign > INT_MAX || res * sign < INT_MIN)
+			return (LONG_MAX);
 		i++;
 	}
 	return (res * sign);
 }
 
-//suponiendo que la lista es doblemente enlazada
 int	check_duplicate(t_stack *stack, int num)
 {
 	while (stack)
