@@ -6,14 +6,14 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 17:29:49 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/19 19:19:59 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/19 19:57:27 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
 //sintaxis correcta
-static	int	check_digit(char *array)
+static int	check_digit(char *array)
 {
 	int	i;
 
@@ -72,7 +72,7 @@ t_stack	*parse_args(int argc, char **argv)
 {
 	t_stack	*stack_a;
 	char	**split;
-	int	i;
+	int		i;
 
 	stack_a = NULL;
 	i = 1;
