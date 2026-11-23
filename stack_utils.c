@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:46:33 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/19 19:07:11 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/23 20:31:30 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,23 +43,70 @@ void	add_back(t_stack **stack, t_stack *new_node)
 		*stack = new_node;
 		return ;
 	}
-	last = *stack;
-	while (last->next != NULL)
-		last = last->next;
+	last = (*stack)->prev;
 	last->next = new_node;
 	new_node->prev = last;
-	return ;
+	new_node->next = *stack;
+	(*stack)->prev = new_node;
 }
 //is_sorted para ver si la lista esta ordenada de menor a mayor
 int	is_sorted(t_stack *stack)
 {
+	t_stack	*current;
+	
 	if (!stack)
 		return (1);
-	while (stack->next)
+	current = stack;
+	while (current->next != stack)
 	{
-		if (stack->nbr > stack->next->nbr)
+		if (current->nbr > current->next->nbr)
 			return (0);
-		stack = stack->next;
+		current = current->next;
 	}
 	return (1);
+}
+int	stack_size(t_stack *stack)
+{
+	t_stack	*current;
+	int		size;
+
+	if (!stack)
+		return (0);
+	size = 1;
+	current = stack->next;
+	while (current != stack)
+	{
+		size++;
+		current = current->next;
+	}
+	return (size);
+}
+
+void	assign_index(t_stack *stack)
+//void por que no devuelve nada, el resultado se guarda en cada nodo
+{
+	t_stack	*current;
+	t_stack	*other;
+	int		size;
+	int		i;
+	int		j;
+	
+	size = stack_size(stack);
+	current = stack;
+	i = 0;
+	while (i < size) //a quien le calculo el index
+	{
+		current->index = 0;
+		other = stack;
+		j = 0;
+		while (j < size) //cuenta todos los index 
+		{
+			if (other->nbr < current->nbr)
+				current->index++;
+			other = other->next;
+			j++;
+		}
+		current = current->next;
+		i++;
+	}
 }

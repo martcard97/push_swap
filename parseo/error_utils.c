@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/17 18:53:19 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/18 18:07:32 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/23 19:06:21 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,14 +30,17 @@ void	free_split(char **split)
 void	free_stack(t_stack **stack)
 {
 	t_stack	*tmp;
+	t_stack	*current;
 
 	if (!stack || !*stack)
 		return ;
-	while (*stack)
+	(*stack)->prev->next = NULL;
+	current = *stack;
+	while (current)
 	{
-		tmp = (*stack)->next;
-		free(*stack);
-		*stack = tmp;
+		tmp = current->next;
+		free(current);
+		current = tmp;
 	}
 	*stack = NULL;
 }

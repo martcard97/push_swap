@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/17 18:51:25 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/19 19:04:26 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/23 19:36:04 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,11 +42,18 @@ long	ft_atol(const char *str)
 
 int	check_duplicate(t_stack *stack, int num)
 {
-	while (stack)
+	t_stack	*current;
+	
+	if (!stack)
+		return (0);
+	if (stack->nbr == num)
+		return (1);
+	current = stack->next;
+	while (current != stack)
 	{
-		if (stack->nbr == num)
+		if (current->nbr == num)
 			return (1);
-		stack = stack->next;
+		current = current->next;
 	}
 	return (0);
 }
