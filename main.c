@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:52:48 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/23 13:42:42 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/24 16:10:06 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,5 +26,5 @@ int	main(int argc, char **argv)
 		//sort_stack(&stack_a, &stack_b);
 	//free_stack(&stack_a)
 	//free stack_b
-	return(0);
+	return (0);
 }

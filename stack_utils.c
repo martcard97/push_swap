@@ -6,15 +6,12 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:46:33 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/23 20:31:30 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/24 16:09:34 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-//create_node(int value)
-//reserva memoria para malloc, asigna el entero incializado y pone sus punteros 
-// next y prev a NULL
 t_stack	*create_node(int nbr)
 {
 	t_stack	*new_node;
@@ -24,8 +21,8 @@ t_stack	*create_node(int nbr)
 		return (NULL);
 	new_node->nbr = nbr;
 	new_node->index = 0;
-	new_node->next = NULL;
-	new_node->prev = NULL;
+	new_node->next = new_node;
+	new_node->prev = new_node;
 	return (new_node);
 }
 
@@ -65,6 +62,7 @@ int	is_sorted(t_stack *stack)
 	}
 	return (1);
 }
+
 int	stack_size(t_stack *stack)
 {
 	t_stack	*current;
