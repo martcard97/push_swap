@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:46:33 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/24 16:09:34 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/24 16:16:29 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,11 +46,12 @@ void	add_back(t_stack **stack, t_stack *new_node)
 	new_node->next = *stack;
 	(*stack)->prev = new_node;
 }
+
 //is_sorted para ver si la lista esta ordenada de menor a mayor
 int	is_sorted(t_stack *stack)
 {
 	t_stack	*current;
-	
+
 	if (!stack)
 		return (1);
 	current = stack;
@@ -88,7 +89,7 @@ void	assign_index(t_stack *stack)
 	int		size;
 	int		i;
 	int		j;
-	
+
 	size = stack_size(stack);
 	current = stack;
 	i = 0;

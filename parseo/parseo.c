@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 17:29:49 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/19 19:57:27 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/24 16:16:53 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,7 +48,7 @@ static void	process_split(t_stack **stack_a, char **split)
 	t_stack	*node;
 	int		num;
 	int		j;
-	
+
 	if (!split || !split[0])
 		error_exit(stack_a, split);
 	j = 0;

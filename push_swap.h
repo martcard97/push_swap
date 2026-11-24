@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:55:02 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/23 20:32:13 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/24 16:14:26 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,14 +28,14 @@ typedef struct s_stack
 
 t_stack	*parse_args(int argc, char **argv);
 long	ft_atol(const char *str);
-int	check_duplicate(t_stack *stack, int num);
+int		check_duplicate(t_stack *stack, int num);
 void	free_split(char **split);
 void	free_stack(t_stack **stack);
 void	error_exit(t_stack **stack, char **split);
 t_stack	*create_node(int nbr);
 void	add_back(t_stack **stack, t_stack *new_node);
-int	is_sorted(t_stack *stack);
-int	stack_size(t_stack *stack);
+int		is_sorted(t_stack *stack);
+int		stack_size(t_stack *stack);
 void	assign_index(t_stack *stack);
 
 #endif
