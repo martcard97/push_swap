@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:55:02 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/24 16:14:26 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/25 13:58:38 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,9 @@ typedef struct s_stack
 {
 	int				nbr;
 	int				index;
+	int				pos;
+	int				cost;
+	struct s_stack	*target;
 	struct s_stack	*next;
 	struct s_stack	*prev;
 }	t_stack;
