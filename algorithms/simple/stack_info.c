@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 14:04:42 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/25 19:40:37 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/26 14:22:26 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -76,21 +76,3 @@ t_stack	*find_min(t_stack *stack)
 	return (min_node);
 }
 
-int	get_position(t_stack *stack, t_stack *target)
-{
-	int		pos;
-	t_stack	*current;
-
-	if (!stack || !target)
-		return (-1);
-	pos = 0;
-	current = stack;
-	while (current)
-	{
-		if (current == target)
-			return (pos);
-		current = current->next;
-		pos = pos + 1;
-	}
-	return (-1);
-}
