@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 20:31:23 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/26 20:59:34 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/26 21:03:54 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,4 +33,7 @@ t_stack	*find_target_b(t_stack *node, t_stack *stack_b)
 		current = current->next;
 		i++;
 	}
+	if (target == NULL)
+		return (find_max(stack_b));
+	return (target);
 }
