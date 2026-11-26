@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 14:03:45 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/26 19:06:47 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/26 20:29:31 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,6 +36,7 @@ void	move_to_head(t_stack **stack, int pos, int size, char stack_name)
 		}
 	}
 }
+
 void	rotate_stack(t_stack **stack, char stack_name, int dir)
 {
 	if (dir > 0)

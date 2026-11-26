@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:55:02 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/26 13:35:05 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/26 20:28:27 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,5 +41,10 @@ void	add_back(t_stack **stack, t_stack *new_node);
 int		is_sorted(t_stack *stack);
 int		stack_size(t_stack *stack);
 void	assign_index(t_stack *stack);
+void	update_pos(t_stack *stack);
+t_stack	*find_max(t_stack *stack);
+t_stack	*find_min(t_stack *stack);
+void	move_to_head(t_stack **stack, int pos, int size, char stack_name);
+void	rotate_stack(t_stack **stack, char stack_name, int dir);
 
 #endif

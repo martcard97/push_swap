@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:46:33 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/25 14:01:09 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/26 20:26:25 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,8 @@ t_stack	*create_node(int nbr)
 	new_node->nbr = nbr;
 	new_node->index = 0;
 	new_node->pos = 0;
-	new_node->cost = 0;
+	new_node->cost_a = 0;
+	new_node->cost_b = 0;
 	new_node->target = NULL;
 	new_node->next = new_node;
 	new_node->prev = new_node;

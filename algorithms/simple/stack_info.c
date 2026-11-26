@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 14:04:42 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/26 14:22:26 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/26 20:29:53 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,6 +30,7 @@ void	update_pos(t_stack *stack)
 		current = current->next;
 	}
 }
+
 t_stack	*find_max(t_stack *stack)
 {
 	int		i;
@@ -75,4 +76,3 @@ t_stack	*find_min(t_stack *stack)
 	}
 	return (min_node);
 }
-
