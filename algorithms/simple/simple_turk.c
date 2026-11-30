@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 14:03:45 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/30 18:57:59 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/30 19:41:09 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,4 +49,16 @@ void	turk_sort(t_stack **stack_a, t_stack **stack_b)
 	update_pos(*stack_a);
 	min_node = find_min(*stack_a);
 	move_to_head(stack_a, min_node->pos, stack_size(*stack_a), 'a');
+}
+
+void	sort_stack(t_stack **stack_a, t_stack **stack_b)
+{
+	if (!stack_a || !*stack_a || is_sorted(*stack_a))
+		return ;
+	if (stack_size(*stack_a) == 2)
+		ft_sa(stack_a);
+	else if (stack_size(*stack_a) == 3)
+		ft_sort_three(stack_a);
+	else
+		turk_sort(stack_a, stack_b);
 }

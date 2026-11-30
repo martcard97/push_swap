@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:55:02 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/30 18:56:40 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/30 19:41:56 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,5 +56,8 @@ void	rotate_rest(t_stack **stack, char stack_name, int cost);
 void	rotate_both(t_stack **stack_a, t_stack **stack_b, int *cost_a, int *cost_b);
 void	move_cheapest(t_stack **stack_a, t_stack **stack_b);
 t_stack	*find_target_a(t_stack *node, t_stack *stack_a);
+void	sort_stack(t_stack **stack_a, t_stack **stack_b);
+void	ft_sort_three(t_stack **stack_a);
+void	turk_sort(t_stack **stack_a, t_stack **stack_b);
 
 #endif
