@@ -6,11 +6,9 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:52:48 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/30 19:43:01 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/30 19:56:34 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "push_swap.h"
 
 #include "push_swap.h"
 
