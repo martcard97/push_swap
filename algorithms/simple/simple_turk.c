@@ -6,51 +6,47 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 14:03:45 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/26 20:29:31 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/30 18:57:59 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	move_to_head(t_stack **stack, int pos, int size, char stack_name)
+static void	push_back_to_a(t_stack **stack_a, t_stack **stack_b)
 {
-	int	steps;
+	t_stack	*target;
 
-	if (!stack || !*stack || pos < 0 || size <= 0)
-		return ;
-	if (pos <= size / 2)
+	while (*stack_b)
 	{
-		while (pos > 0)
-		{
-			rotate_stack(stack, stack_name, 1);
-			pos--;
-		}
-	}
-	else
-	{
-		steps = size - pos; //steps son los movimientos que me quedan por hacer
-		while (steps > 0)
-		{
-			rotate_stack(stack, stack_name, 0);
-			steps--;
-		}
+		update_pos(*stack_a);
+		update_pos(*stack_b);
+		target = find_target_a(*stack_b, *stack_a);
+		move_to_head(stack_a, target->pos, stack_size(*stack_a), 'a');
+		ft_pa(stack_a, stack_b);
 	}
 }
 
-void	rotate_stack(t_stack **stack, char stack_name, int dir)
+void	turk_sort(t_stack **stack_a, t_stack **stack_b)
 {
-	if (dir > 0)
+	t_stack	*min_node;
+
+	if (!stack_a || !*stack_a || !stack_b)
+		return ;
+	if (stack_size(*stack_a) > 3)
+		ft_pb(stack_a, stack_b);
+	if (stack_size(*stack_a) > 3)
+		ft_pb(stack_a, stack_b);
+	while (stack_size(*stack_a) > 3)
 	{
-		if (stack_name == 'a')
-			ft_ra(stack);
-		else
-			ft_rb(stack);
+		update_pos(*stack_a);
+		update_pos(*stack_b);
+		set_targets_b(*stack_a, *stack_b);
+		set_costs(*stack_a, *stack_b);
+		move_cheapest(stack_a, stack_b);
 	}
-	else
-	{
-		if (stack_name == 'a')
-			ft_rra(stack);
-		else
-			ft_rrb(stack);
-	}
+	ft_sort_three(stack_a);
+	push_back_to_a(stack_a, stack_b);
+	update_pos(*stack_a);
+	min_node = find_min(*stack_a);
+	move_to_head(stack_a, min_node->pos, stack_size(*stack_a), 'a');
 }

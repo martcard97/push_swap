@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:55:02 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/26 20:28:27 by martcard         ###   ########.fr       */
+/*   Updated: 2026/11/30 18:56:40 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,6 +45,16 @@ void	update_pos(t_stack *stack);
 t_stack	*find_max(t_stack *stack);
 t_stack	*find_min(t_stack *stack);
 void	move_to_head(t_stack **stack, int pos, int size, char stack_name);
-void	rotate_stack(t_stack **stack, char stack_name, int dir);
+t_stack	*find_target_b(t_stack *node, t_stack *stack_b);
+void	set_targets_b(t_stack *stack_a, t_stack *stack_b);;
+int		calc_cost(int pos, int size);
+void	set_costs(t_stack *stack_a, t_stack *stack_b);
+int		ft_abs(int n);
+int		total_cost(t_stack *node);
+t_stack	*find_cheapest(t_stack *stack_a);
+void	rotate_rest(t_stack **stack, char stack_name, int cost);
+void	rotate_both(t_stack **stack_a, t_stack **stack_b, int *cost_a, int *cost_b);
+void	move_cheapest(t_stack **stack_a, t_stack **stack_b);
+t_stack	*find_target_a(t_stack *node, t_stack *stack_a);
 
 #endif
