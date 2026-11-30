@@ -1,20 +1,17 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_rrr.c                                           :+:      :+:    :+:   */
+/*   ft_rra.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
+/*   By: mande-la <mande-la@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/24 16:39:41 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/24 16:40:07 by martcard         ###   ########.fr       */
+/*   Created: 2026/11/23 21:26:14 by username          #+#    #+#             */
+/*   Updated: 2026/11/23 21:28:52 by mande-la         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
-
-void	ft_rrr(t_stack **stack_a, t_stack **stack_b)
+void	ft_rra(t_stack **stack_a)
 {
 	ft_rev_rot(stack_a);
-	ft_rev_rot(stack_b);
-	write(1, "rrr\n", 4);
+	write(1, "rra\n", 4);
 }

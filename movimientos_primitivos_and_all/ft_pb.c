@@ -3,14 +3,12 @@
 /*                                                        :::      ::::::::   */
 /*   ft_pb.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
+/*   By: mande-la <mande-la@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/23 21:15:42 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/24 16:35:20 by martcard         ###   ########.fr       */
+/*   Created: 2026/11/23 21:15:42 by username          #+#    #+#             */
+/*   Updated: 2026/11/23 21:16:25 by mande-la         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "push_swap.h"
 
 void	ft_pb(t_stack **stack_b)
 {

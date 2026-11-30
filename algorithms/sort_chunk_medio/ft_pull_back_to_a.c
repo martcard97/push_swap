@@ -1,0 +1,31 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_pull_back_to_a.c                                :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: mande-la <mande-la@student.42malaga.com>   +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/24 20:00:47 by username          #+#    #+#             */
+/*   Updated: 2026/11/24 20:57:19 by mande-la         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+void	ft_pull_back_to_a(t_stack **stack_a, t_stack **stack_b)
+{
+	int	max_pos;
+	int	size;
+
+	if (!stack_a || !stack_b || !*stack_b)
+		return ;
+	while (*stack_b)
+	{
+		max_pos = ft_get_max_pos(*stack_b);
+		size = ft_lstsize(*stack_b);
+		if (max_pos == 0)
+			ft_pa(stack_b, stack_a);
+		else if (max_pos <= (size / 2))
+			ft_rb(stack_b);
+		else
+			ft_rrb(stack_b);
+	}
+}

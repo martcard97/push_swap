@@ -1,21 +1,17 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_sort_two.c                                      :+:      :+:    :+:   */
+/*   ft_sa.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
+/*   By: mande-la <mande-la@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/23 18:12:13 by username          #+#    #+#             */
-/*   Updated: 2026/11/30 19:58:58 by martcard         ###   ########.fr       */
+/*   Created: 2026/11/23 20:58:15 by username          #+#    #+#             */
+/*   Updated: 2026/11/23 21:04:04 by mande-la         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
-//de momento no se usa, lo hago en simple_turk con ft_sa
-void	ft_sort_two(t_stack **stack_a)
+void	ft_sa(t_stack **stack_a)
 {
-	if (!(*stack_a) || !(*stack_a)->next)
-		return ;
-	if ((*stack_a)->index > (*stack_a)->next->index)
-		ft_sa(stack_a);
+	ft_swap(stack_a);
+	write(1, "sa\n", 3);
 }
