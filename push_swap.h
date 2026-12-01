@@ -6,14 +6,14 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:55:02 by martcard          #+#    #+#             */
-/*   Updated: 2026/12/01 14:34:52 by martcard         ###   ########.fr       */
+/*   Updated: 2026/12/01 16:03:53 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
 
-//añadir libft
+# include "libft/libft.h"
 # include <stdlib.h>
 # include <unistd.h>
 # include <limits.h>
