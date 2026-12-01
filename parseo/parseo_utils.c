@@ -6,13 +6,12 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/17 18:51:25 by martcard          #+#    #+#             */
-/*   Updated: 2026/11/24 16:18:30 by martcard         ###   ########.fr       */
+/*   Updated: 2026/12/01 14:37:32 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-//convierte cadena a num para ver si esta dentro de INT
 long	ft_atol(const char *str)
 {
 	long	res;

@@ -3,15 +3,17 @@
 /*                                                        :::      ::::::::   */
 /*   ft_pa.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mande-la <mande-la@student.42malaga.com>   +#+  +:+       +#+        */
+/*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 21:14:00 by username          #+#    #+#             */
-/*   Updated: 2026/11/23 21:31:44 by mande-la         ###   ########.fr       */
+/*   Updated: 2026/12/01 14:31:08 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-void	ft_pa(t_stack **stack_a)
+#include "push_swap.h"
+
+void	ft_pa(t_stack **stack_a, t_stack **stack_b)
 {
-	ft_push(stack_a);
+	ft_push(stack_b, stack_a);
 	write(1, "pa\n", 3);
 }
