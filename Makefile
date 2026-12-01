@@ -11,41 +11,41 @@ LIBFT = $(LIBFT_DIR)/libft.a
 
 SRCS = main.c \
 	stack_utils.c \
-	ft_sort_stack.c \
-	ft_compute_disorder.c \
-	parseo.c \
-	parseo_utils.c \
-	error_utils.c \
-	ft_swap.c \
-	ft_ss.c \
-	ft_sb.c \
-	ft_sa.c \
-	ft_rrr.c \
-	ft_rrb.c \
-	ft_rra.c \
-	ft_rr.c \
-	ft_rot.c \
-	ft_rev_rot.c \
-	ft_rb.c \
-	ft_ra.c \
-	ft_push.c \
-	ft_pb.c \
-	ft_pa.c \
-	ft_radix_sort.c \
-	ft_push_chunks_to_b.c \
-	ft_pull_back_to_a.c \
-	ft_get_min_pos.c \
-	ft_get_max_pos.c \
-	ft_chunk_sort.c \
-	ft_sort_two.c \
-	ft_sort_three.c \
-	ft_sort_four.c \
-	ft_sort_five.c \
-	simple_turk.c \
-	stack_info.c \
-	turk_cost.c \
-	turk_move.c \
-	turk_target.c
+	sort_stack/ft_sort_stack.c \
+	sort_stack/ft_compute_disorder.c \
+	parseo/parseo.c \
+	parseo/parseo_utils.c \
+	parseo/error_utils.c \
+	moves/ft_swap.c \
+	moves/ft_ss.c \
+	moves/ft_sb.c \
+	moves/ft_sa.c \
+	moves/ft_rrr.c \
+	moves/ft_rrb.c \
+	moves/ft_rra.c \
+	moves/ft_rr.c \
+	moves/ft_rot.c \
+	moves/ft_rev_rot.c \
+	moves/ft_rb.c \
+	moves/ft_ra.c \
+	moves/ft_push.c \
+	moves/ft_pb.c \
+	moves/ft_pa.c \
+	algorithms/sort_radix_alto/ft_radix_sort.c \
+	algorithms/sort_chunk_medio/ft_push_chunks_to_b.c \
+	algorithms/sort_chunk_medio/ft_pull_back_to_a.c \
+	algorithms/sort_chunk_medio/ft_get_min_pos.c \
+	algorithms/sort_chunk_medio/ft_get_max_pos.c \
+	algorithms/sort_chunk_medio/ft_chunk_sort.c \
+	algorithms/sort_2_3_4_5/ft_sort_two.c \
+	algorithms/sort_2_3_4_5/ft_sort_three.c \
+	algorithms/sort_2_3_4_5/ft_sort_four.c \
+	algorithms/sort_2_3_4_5/ft_sort_five.c \
+	simple_turk/simple_turk.c \
+	simple_turk/stack_info.c \
+	simple_turk/turk_cost.c \
+	simple_turk/turk_move.c \
+	simple_turk/turk_target.c
 
 OBJS = $(addprefix $(OBJ_DIR)/, $(SRCS:.c=.o))
 
@@ -58,7 +58,7 @@ $(LIBFT):
 	$(MAKE) -C $(LIBFT_DIR)
 
 $(OBJ_DIR)/%.o: $(SRC_DIR)/%.c push_swap.h
-	@mkdir -p $(OBJ_DIR)
+	@mkdir -p $(dir $@)
 	$(CC) $(CFLAGS) -I. -c $< -o $@
 
 clean:
