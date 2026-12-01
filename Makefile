@@ -10,9 +10,9 @@ LIBFT_DIR = Libft
 LIBFT = $(LIBFT_DIR)/libft.a
 
 SRCS = main.c \
-	stacks_utils.c \
-	ft_is_sorted.c \
+	stack_utils.c \
 	ft_sort_stack.c \
+	ft_compute_disorder.c \
 	parseo.c \
 	parseo_utils.c \
 	error_utils.c \

@@ -1,15 +1,28 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   ft_sort_stack.c                                   :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/25 19:27:41 by username         #+#    #+#              */
-/*   Updated: 2026/11/25 19:28:36 by username        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   ft_sort_stack.c                                    :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/25 19:27:41 by mande-la          #+#    #+#             */
+/*   Updated: 2026/12/01 18:26:46 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-ft_sort_stack(t_stack * *stack_a, t_stack * *stack_b)
+void	ft_sort_stack(t_stack **stack_a, t_stack **stack_b)
+{
+	float	disorder;
+
+	if (is_sorted(*stack_a) == 1)
+		return ;
+	disorder = ft_compute_disorder(*stack_a);
+	if (disorder < 0.2)
+		ft_simple_turk(stack_a);
+	else if (disorder >= 0.2 && disorder < 0.5)
+		ft_chunk_medio(stack_a, stack_b);
+	else if (disorder >= 0.5)
+		ft_radix_alto(stack_a, stack_b);
+}

@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:55:02 by martcard          #+#    #+#             */
-/*   Updated: 2026/12/01 17:54:42 by martcard         ###   ########.fr       */
+/*   Updated: 2026/12/01 18:25:45 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -86,5 +86,6 @@ int		ft_get_max_pos(t_stack *stack);
 int		ft_get_min_pos(t_stack *stack);
 void	ft_pull_back_to_a(t_stack **stack_a, t_stack **stack_b);
 void	ft_push_chunks_to_b(t_stack **stack_a, t_stack **stack_b, int range);
+float	ft_compute_disorder(t_stack *stack);
 
 #endif
