@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 20:00:47 by username          #+#    #+#             */
-/*   Updated: 2026/12/01 17:51:46 by martcard         ###   ########.fr       */
+/*   Updated: 2026/12/07 16:27:07 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ void	ft_pull_back_to_a(t_stack **stack_a, t_stack **stack_b)
 	while (*stack_b)
 	{
 		max_pos = ft_get_max_pos(*stack_b);
-		size = ft_lstsize(*stack_b);
+		size = ft_stack_size(*stack_b);
 		if (max_pos == 0)
 			ft_pa(stack_b, stack_a);
 		else if (max_pos <= (size / 2))

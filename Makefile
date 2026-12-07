@@ -41,11 +41,11 @@ SRCS = main.c \
 	algorithms/sort_2_3_4_5/ft_sort_three.c \
 	algorithms/sort_2_3_4_5/ft_sort_four.c \
 	algorithms/sort_2_3_4_5/ft_sort_five.c \
-	simple_turk/simple_turk.c \
-	simple_turk/stack_info.c \
-	simple_turk/turk_cost.c \
-	simple_turk/turk_move.c \
-	simple_turk/turk_target.c
+	algorithms/simple_turk/simple_turk.c \
+	algorithms/simple_turk/stack_info.c \
+	algorithms/simple_turk/turk_cost.c \
+	algorithms/simple_turk/turk_move.c \
+	algorithms/simple_turk/turk_target.c
 
 OBJS = $(addprefix $(OBJ_DIR)/, $(SRCS:.c=.o))
 
