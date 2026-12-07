@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:55:02 by martcard          #+#    #+#             */
-/*   Updated: 2026/12/01 19:35:57 by martcard         ###   ########.fr       */
+/*   Updated: 2026/12/07 14:41:28 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -91,5 +91,6 @@ void	ft_sort_stack(t_stack **stack_a, t_stack **stack_b);
 void	ft_simple_turk(t_stack **stack_a);
 void	ft_chunk_medio(t_stack **stack_a, t_stack **stack_b);
 void	ft_radix_alto(t_stack **stack_a, t_stack **stack_b);
+int		ft_stack_size(t_stack *stack);
 
 #endif

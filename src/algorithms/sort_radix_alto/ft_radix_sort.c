@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   ft_radix_sort.c                                   :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/25 12:18:15 by username         #+#    #+#              */
-/*   Updated: 2026/11/25 17:42:44 by username        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   ft_radix_sort.c                                    :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/25 12:18:15 by username          #+#    #+#             */
+/*   Updated: 2026/12/07 14:43:21 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,7 @@ void	ft_radix_sort(t_stack **stack_a, t_stack **stack_b)
 	int	max_bits;
 
 	i = 0;
-	size = ft_lstsize(*stack_a);
+	size = ft_stack_size(*stack_a);
 	max_bits = ft_get_max_bits(size);
 	while (i < max_bits)
 	{
