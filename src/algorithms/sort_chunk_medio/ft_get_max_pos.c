@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 20:23:56 by username          #+#    #+#             */
-/*   Updated: 2026/12/01 17:50:28 by martcard         ###   ########.fr       */
+/*   Updated: 2026/12/14 16:37:49 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,15 +15,17 @@
 int	ft_get_max_pos(t_stack *stack)
 {
 	int	i;
+	int	size;
 	int	max_index;
 	int	max_pos;
 
 	if (!stack)
 		return (-1);
+	size = stack_size(stack);
 	max_pos = 0;
 	i = 0;
 	max_index = stack->index;
-	while (stack)
+	while (i < size)
 	{
 		if (stack->index > max_index)
 		{

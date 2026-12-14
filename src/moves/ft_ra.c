@@ -6,14 +6,15 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 21:17:41 by username          #+#    #+#             */
-/*   Updated: 2026/12/01 17:10:20 by martcard         ###   ########.fr       */
+/*   Updated: 2026/12/14 16:22:06 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	ft_ra(t_stack **stack_a)
+void	ft_ra(t_stack **stack_a, t_data *data)
 {
 	ft_rot(stack_a);
+	data->ops.ra++;
 	write(1, "ra\n", 3);
 }

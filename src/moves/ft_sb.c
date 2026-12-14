@@ -6,14 +6,15 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 21:10:17 by username          #+#    #+#             */
-/*   Updated: 2026/12/01 17:48:48 by martcard         ###   ########.fr       */
+/*   Updated: 2026/12/14 16:21:45 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	ft_sb(t_stack **stack_b)
+void	ft_sb(t_stack **stack_b, t_data *data)
 {
 	ft_swap(stack_b);
+	data->ops.sb++;
 	write(1, "sb\n", 3);
 }

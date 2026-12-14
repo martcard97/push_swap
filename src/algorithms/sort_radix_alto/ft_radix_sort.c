@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 12:18:15 by username          #+#    #+#             */
-/*   Updated: 2026/12/07 16:25:18 by martcard         ###   ########.fr       */
+/*   Updated: 2026/12/14 16:38:50 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,7 @@ static int	ft_get_max_bits(int size)
 	return (max_bits);
 }
 
-void	ft_radix_sort(t_stack **stack_a, t_stack **stack_b)
+void	ft_radix_sort(t_stack **stack_a, t_stack **stack_b, t_data *data)
 {
 	int	i;
 	int	j;
@@ -32,7 +32,7 @@ void	ft_radix_sort(t_stack **stack_a, t_stack **stack_b)
 	int	max_bits;
 
 	i = 0;
-	size = ft_stack_size(*stack_a);
+	size = stack_size(*stack_a);
 	max_bits = ft_get_max_bits(size);
 	while (i < max_bits)
 	{
@@ -40,13 +40,13 @@ void	ft_radix_sort(t_stack **stack_a, t_stack **stack_b)
 		while (j < size)
 		{
 			if ((((*stack_a)->index >> i) & 1) == 0)
-				ft_pb(stack_a, stack_b);
+				ft_pb(stack_a, stack_b, data);
 			else
-				ft_ra(stack_a);
+				ft_ra(stack_a, data);
 			j++;
 		}
 		while (*stack_b)
-			ft_pa(stack_a, stack_b);
+			ft_pa(stack_a, stack_b, data);
 		i++;
 	}
 }
