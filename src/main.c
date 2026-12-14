@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:52:48 by martcard          #+#    #+#             */
-/*   Updated: 2026/12/14 16:15:13 by martcard         ###   ########.fr       */
+/*   Updated: 2026/12/14 16:58:35 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -62,7 +62,7 @@ int	main(int argc, char **argv)
 	stack_b = NULL;
 	assign_index(stack_a);
 	data.disorder = ft_compute_disorder(stack_a);
-	sort_stack(&stack_a, &stack_b, &data);
+	ft_sort_stack(&stack_a, &stack_b, &data);
 	if (data.bench)
 		print_bench(&data);
 	free_stack(&stack_a);

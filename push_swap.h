@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:55:02 by martcard          #+#    #+#             */
-/*   Updated: 2026/12/14 16:16:34 by martcard         ###   ########.fr       */
+/*   Updated: 2026/12/14 16:58:25 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -100,6 +100,7 @@ t_stack	*find_min(t_stack *stack);
 int		ft_get_max_pos(t_stack *stack);
 int		ft_get_min_pos(t_stack *stack);
 float	ft_compute_disorder(t_stack *stack);
+void	ft_sort_stack(t_stack **stack_a, t_stack **stack_b, t_data *data);
 
 //costes y movimientos (turk)
 int		calc_cost(int pos, int size);

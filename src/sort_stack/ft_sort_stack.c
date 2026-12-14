@@ -6,13 +6,13 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 19:27:41 by mande-la          #+#    #+#             */
-/*   Updated: 2026/12/14 16:30:47 by martcard         ###   ########.fr       */
+/*   Updated: 2026/12/14 16:47:53 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	sort_stack(t_stack **stack_a, t_stack **stack_b, t_data *data)
+void	ft_sort_stack(t_stack **stack_a, t_stack **stack_b, t_data *data)
 {
 	float	disorder;
 

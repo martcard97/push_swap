@@ -45,7 +45,8 @@ SRCS = main.c \
 	algorithms/simple_turk/stack_info.c \
 	algorithms/simple_turk/turk_cost.c \
 	algorithms/simple_turk/turk_move.c \
-	algorithms/simple_turk/turk_target.c
+	algorithms/simple_turk/turk_target.c \
+	algorithms/bench/print_bench.c 
 
 OBJS = $(addprefix $(OBJ_DIR)/, $(SRCS:.c=.o))
 
