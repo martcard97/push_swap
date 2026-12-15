@@ -26,6 +26,14 @@ typedef enum e_strategy
 	STRAT_COMPLEX
 }	t_strategy;
 
+typedef enum e_algo
+{
+	ALGO_NONE,
+	ALGO_TURK,
+	ALGO_CHUNK,
+	ALGO_RADIX
+}	t_algo;
+
 typedef struct s_stack
 {
 	int				nbr;
@@ -58,6 +66,7 @@ typedef struct s_data
 	int		bench;
 	int		strategy;
 	float	disorder;
+	t_algo	algo;
 	t_ops	ops;
 }	t_data;
 
@@ -118,7 +127,6 @@ void	rotate_both(t_stack **stack_a, t_stack **stack_b,
 void	move_cheapest(t_stack **stack_a, t_stack **stack_b, t_data *data);
 
 //algoritmos
-void	sort_stack(t_stack **stack_a, t_stack **stack_b, t_data *data);
 void	ft_sort_two(t_stack **stack_a, t_data *data);
 void	ft_sort_three(t_stack **stack_a, t_data *data);
 void	ft_sort_four(t_stack **stack_a, t_stack **stack_b, t_data *data);

@@ -42,12 +42,14 @@ static void	print_strategy(t_data *data)
 		ft_putstr_fd("Medium / O(n sqrt(n))\n", 2);
 	else if (data->strategy == STRAT_COMPLEX)
 		ft_putstr_fd("Complex / O(n log n)\n", 2);
-	else if (data->disorder < 0.2f)
-		ft_putstr_fd("Adaptive / O(n)\n", 2);
-	else if (data->disorder < 0.5f)
-		ft_putstr_fd("Adaptive / O(n sqrt(n))\n", 2);
+	else if (data->algo == ALGO_TURK)
+		ft_putstr_fd("Adaptive (Turk) / O(n^2)\n", 2);
+	else if (data->algo == ALGO_CHUNK)
+		ft_putstr_fd("Adaptive (Chunk) / O(n sqrt(n))\n", 2);
+	else if (data->algo == ALGO_RADIX)
+		ft_putstr_fd("Adaptive (Radix) / O(n log n)\n", 2);
 	else
-		ft_putstr_fd("Adaptive / O(n log n)\n", 2);
+		ft_putstr_fd("Adaptive / O(1)\n", 2);
 }
 
 static int	total_ops(t_ops *ops)

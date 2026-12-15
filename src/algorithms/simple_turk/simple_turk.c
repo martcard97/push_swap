@@ -51,14 +51,4 @@ void	ft_simple_turk(t_stack **stack_a, t_stack **stack_b, t_data *data)
 	move_to_head(stack_a, min_node->pos, 'a', data);
 }
 
-void	sort_stack(t_stack **stack_a, t_stack **stack_b, t_data *data)
-{
-	if (!stack_a || !*stack_a || is_sorted(*stack_a))
-		return ;
-	if (stack_size(*stack_a) == 2)
-		ft_sa(stack_a, data);
-	else if (stack_size(*stack_a) == 3)
-		ft_sort_three(stack_a, data);
-	else
-		ft_simple_turk(stack_a, stack_b, data);
-}
+
