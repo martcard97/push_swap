@@ -50,5 +50,3 @@ void	ft_simple_turk(t_stack **stack_a, t_stack **stack_b, t_data *data)
 	min_node = find_min(*stack_a);
 	move_to_head(stack_a, min_node->pos, 'a', data);
 }
-
-

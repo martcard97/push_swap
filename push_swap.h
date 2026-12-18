@@ -70,13 +70,13 @@ typedef struct s_data
 	t_ops	ops;
 }	t_data;
 
-//base movs (no imprimen ni cuentan)
+//base movs
 void	ft_push(t_stack **src, t_stack **dst);
 void	ft_swap(t_stack **stack);
 void	ft_rot(t_stack **stack);
 void	ft_rev_rot(t_stack **stack);
 
-//movs (imprimen y cuentan)
+//movs
 void	ft_pa(t_stack **stack_a, t_stack **stack_b, t_data *data);
 void	ft_pb(t_stack **stack_a, t_stack **stack_b, t_data *data);
 void	ft_sa(t_stack **stack_a, t_data *data);
@@ -89,7 +89,7 @@ void	ft_rra(t_stack **stack_a, t_data *data);
 void	ft_rrb(t_stack **stack_b, t_data *data);
 void	ft_rrr(t_stack **stack_a, t_stack **stack_b, t_data *data);
 
-//parseo
+//parsing
 t_stack	*parse_args(int argc, char **argv);
 long	ft_atol(const char *str);
 int		check_duplicate(t_stack *stack, int num);
@@ -97,7 +97,7 @@ void	free_split(char **split);
 void	free_stack(t_stack **stack);
 void	error_exit(t_stack **stack, char **split);
 
-//utils del stack
+//utils stack
 t_stack	*create_node(int nbr);
 void	add_back(t_stack **stack, t_stack *new_node);
 int		is_sorted(t_stack *stack);
@@ -111,7 +111,7 @@ int		ft_get_min_pos(t_stack *stack);
 float	ft_compute_disorder(t_stack *stack);
 void	ft_sort_stack(t_stack **stack_a, t_stack **stack_b, t_data *data);
 
-//costes y movimientos (turk)
+//costs and moves (turk)
 int		calc_cost(int pos, int size);
 int		ft_abs(int n);
 int		total_cost(t_stack *node);
@@ -126,7 +126,7 @@ void	rotate_both(t_stack **stack_a, t_stack **stack_b,
 			int *costs, t_data *data);
 void	move_cheapest(t_stack **stack_a, t_stack **stack_b, t_data *data);
 
-//algoritmos
+//algorithms
 void	ft_sort_two(t_stack **stack_a, t_data *data);
 void	ft_sort_three(t_stack **stack_a, t_data *data);
 void	ft_sort_four(t_stack **stack_a, t_stack **stack_b, t_data *data);

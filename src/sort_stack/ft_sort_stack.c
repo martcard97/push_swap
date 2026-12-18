@@ -1,4 +1,4 @@
-/************************************************************************** */
+/**************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
 /*   ft_sort_stack.c                                    :+:      :+:    :+:   */
@@ -50,7 +50,7 @@ static void	choose_algo(int size, t_data *data)
 		data->algo = ALGO_RADIX;
 	else if (data->disorder < 0.2f)
 		data->algo = ALGO_TURK;
-	else if (data->disorder < 0.5f || size <= 200)
+	else if (data->disorder < 0.5f)
 		data->algo = ALGO_CHUNK;
 	else
 		data->algo = ALGO_RADIX;
@@ -65,4 +65,3 @@ void	ft_sort_stack(t_stack **stack_a, t_stack **stack_b, t_data *data)
 	choose_algo(stack_size(*stack_a), data);
 	run_algo(stack_a, stack_b, data);
 }
-
