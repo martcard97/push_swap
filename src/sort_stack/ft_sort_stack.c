@@ -1,4 +1,4 @@
-/**************************************************************************** */
+/* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
 /*   ft_sort_stack.c                                    :+:      :+:    :+:   */
@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 19:27:41 by mande-la          #+#    #+#             */
-/*   Updated: 2026/12/14 19:31:27 by martcard         ###   ########.fr       */
+/*   Updated: 2026/12/18 15:37:27 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,7 +50,7 @@ static void	choose_algo(int size, t_data *data)
 		data->algo = ALGO_RADIX;
 	else if (data->disorder < 0.2f)
 		data->algo = ALGO_TURK;
-	else if (data->disorder < 0.5f)
+	else if (data->disorder < 0.5f || size <= 200)
 		data->algo = ALGO_CHUNK;
 	else
 		data->algo = ALGO_RADIX;
