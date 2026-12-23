@@ -1,4 +1,4 @@
-/* ************************************************************************** */
+/************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
 /*   ft_sort_stack.c                                    :+:      :+:    :+:   */
@@ -6,7 +6,7 @@
 /*   By: martcard <martcard@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 19:27:41 by mande-la          #+#    #+#             */
-/*   Updated: 2026/12/18 15:37:27 by martcard         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:31:27 by martcard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,7 +40,7 @@ static void	run_algo(t_stack **stack_a, t_stack **stack_b, t_data *data)
 		ft_radix_sort(stack_a, stack_b, data);
 }
 
-static void	choose_algo(int size, t_data *data)
+static void	choose_algo(t_data *data)
 {
 	if (data->strategy == STRAT_SIMPLE)
 		data->algo = ALGO_TURK;
@@ -50,7 +50,7 @@ static void	choose_algo(int size, t_data *data)
 		data->algo = ALGO_RADIX;
 	else if (data->disorder < 0.2f)
 		data->algo = ALGO_TURK;
-	else if (data->disorder < 0.5f || size <= 200)
+	else if (data->disorder < 0.5f)
 		data->algo = ALGO_CHUNK;
 	else
 		data->algo = ALGO_RADIX;
@@ -62,6 +62,7 @@ void	ft_sort_stack(t_stack **stack_a, t_stack **stack_b, t_data *data)
 		return ;
 	if (sort_small(stack_a, stack_b, data))
 		return ;
-	choose_algo(stack_size(*stack_a), data);
+	choose_algo(data);
 	run_algo(stack_a, stack_b, data);
 }
+
