@@ -1,4 +1,4 @@
-*Este proyecto ha sido creado como parte del currículo de 42 por mande-la, martcard.*
+*Este proyecto ha sido creado como parte del currículo de 42 por <mande-la>, <martcard>.*
 
 # push_swap
 
@@ -154,9 +154,7 @@ Los resultados cambian de una ejecución a otra porque la entrada es aleatoria. 
 
 ## Recursos
 
-- [Push Swap: Turk Algorithm explained in 6 steps](https://pure-forest.medium.com/push-swap-turk-algorithm-explained-in-6-steps-4c6650a458c0): explicación del algoritmo Turk.
-- [42 Cursus Guide: push_swap](https://42-cursus.gitbook.io/guide/2-rank-02/push_swap): guía general del proyecto.
-- [Push Swap: an easy and efficient algorithm to sort numbers](https://medium.com/@julien-ctx/push-swap-an-easy-and-efficient-algorithm-to-sort-numbers-4b7049c2639a): artículo sobre un algoritmo de ordenación para push_swap.
+<!-- COMPLETAR: referencias consultadas (documentación, artículos, tutoriales, vídeos, repositorios). -->
 
 ### Uso de la IA
 
